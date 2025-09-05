@@ -1,0 +1,117 @@
+/* General Layout */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  padding: 20px;
+  margin: 15px auto;
+  border-radius: 12px;
+  max-width: 600px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  border-bottom: 2px dashed #ddd;
+  padding-bottom: 5px;
+}
+
+/* Colorful cards */
+.card-pink { border-left: 8px solid #ff6f91; }
+.card-green { border-left: 8px solid #28a745; }
+.card-yellow { border-left: 8px solid #ffc107; }
+.card-blue { border-left: 8px solid #007BFF; }
+
+/* Inputs */
+.form-group {
+  margin-bottom: 12px;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 4px;
+}
+
+input, select {
+  width: 100%;
+  max-width: 300px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+
+button {
+  margin-top: 10px;
+  padding: 10px 18px;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.btn-pink { background: #ff6f91; }
+.btn-pink:hover { background: #e85c7d; }
+
+.btn-blue { background: #007BFF; }
+.btn-blue:hover { background: #0056b3; }
+
+.result-box {
+  margin-top: 15px;
+  padding: 12px;
+  background: #f1f8ff;
+  border: 1px solid #c5d9fa;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #1a56db;
+  display: inline-block;
+  min-width: 200px;
+}
+
+pre {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  white-space: pre-wrap;
+  border: 1px solid #e0e0e0;
+}

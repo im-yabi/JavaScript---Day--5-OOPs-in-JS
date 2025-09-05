@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OOPS Task</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1> OOPS Task</h1>
+    <p>Person | Movie | Circle | Uber Calculator</p>
+  </header>
+
+
+  <section class="card card-pink">
+    <h2>👤 Person Details</h2>
+    <div class="form-group">
+      <label>Name</label>
+      <input type="text" id="pName" placeholder="Enter name">
+    </div>
+    <div class="form-group">
+      <label>Age</label>
+      <input type="number" id="pAge" placeholder="Enter age">
+    </div>
+    <div class="form-group">
+      <label>Gender</label>
+      <select id="pGender">
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" id="pEmail" placeholder="Enter email">
+    </div>
+    <div class="form-group">
+      <label>Phone</label>
+      <input type="text" id="pPhone" placeholder="Enter phone">
+    </div>
+    <button class="btn-pink" onclick="createPerson()">👤 Save Person</button>
+    <div id="personOutput" class="result-box"></div>
+  </section>
+
+
+  <section class="card card-green">
+    <h2>🎬 Movies</h2>
+    <pre id="movieOutput"></pre>
+  </section>
+
+
+  <section class="card card-yellow">
+    <h2>🏞️ Circle</h2>
+    <pre id="circleOutput"></pre>
+  </section>
+
+  <section class="card card-blue">
+    <h2>🚖 Uber Price Calculator</h2>
+    <div class="form-group">
+      <label>Distance (km)</label>
+      <input type="number" id="distance" placeholder="Enter distance">
+    </div>
+    <div class="form-group">
+      <label>Duration (minutes)</label>
+      <input type="number" id="duration" placeholder="Enter duration">
+    </div>
+    <button class="btn-blue" onclick="calculateUber()">💰 Calculate Fare</button>
+    <div id="uberOutput" class="result-box"></div>
+  </section>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
